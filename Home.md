@@ -1,1 +1,1 @@
-# ## ### Welcome to the Minesweeper wiki!
+# Minesweeper
